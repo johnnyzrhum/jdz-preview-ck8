@@ -1,3 +1,4 @@
 .credentials.txt
 *.src.html
 .DS_Store
+.encrypt-site.mjs
